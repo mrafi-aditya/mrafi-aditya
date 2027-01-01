@@ -4,101 +4,47 @@ I'm **Muhammad Rafi Aditya**, also known as **Aditonomy** — an Informatics gra
 
 I enjoy learning through projects and solving practical problems. This portfolio includes individual work and applications I've helped build as part of a team.
 
-[Selected projects](#selected-projects) · [In development](#currently-building) · [Links](#links)
+[Research projects](#research-projects) · [Client projects](#client-projects) · [University projects](#university-projects) · [Links](#links)
 
-## Selected projects
+## Research projects
 
-Individual and team projects across machine learning, networking, and application development.
+### Goat Disease Classification
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 / Goat Disease Classification</h3>
-      <p><strong>Computer vision · Bachelor's thesis · 2026</strong></p>
-      <p>An image-classification application that connects an EfficientNet-B0 model to a camera and upload interface.</p>
-      <p><strong>My work:</strong> model integration, image preprocessing, and a Streamlit interface showing class probabilities and confidence warnings.</p>
-      <p><sub>Python · TensorFlow / Keras · Streamlit</sub></p>
-      <a href="https://github.com/mrafi-aditya/goat-disease-classifier">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 / Stress Indication Detection</h3>
-      <p><strong>NLP · Scientific writing project · 2025</strong></p>
-      <p>A CSV-based application for exploring stress indications in Indonesian-language text using IndoBERT.</p>
-      <p><strong>My work:</strong> text preprocessing, classifier inference, and tables, summaries, and CSV export for reviewing results.</p>
-      <p><sub>Python · pandas · PyTorch · IndoBERT · Streamlit</sub></p>
-      <p><sub>Private repository</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 / K-Stage Hub</h3>
-      <p><strong>Networking · Coursework</strong></p>
-      <p>A fan-community application demonstrating TCP file uploads, UDP video-frame delivery, and shared chat.</p>
-      <p><strong>My work:</strong> TCP/UDP service integration, upload workflows, and a Streamlit interface backed by SQLite.</p>
-      <p><sub>Python · Sockets · SQLite · Streamlit · Docker Compose</sub></p>
-      <a href="https://github.com/mrafi-aditya/k-stage-hub">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 / Raffseal Dashboard</h3>
-      <p><strong>Deployed · Team project</strong></p>
-      <p>A business dashboard developed with the Raffseal team.</p>
-      <p><strong>My work:</strong> dashboard workflows, role-based access, and purchase-order document features.</p>
-      <p><sub>PHP · Laravel · Filament · Livewire · Private source code</sub></p>
-      <a href="https://indoraffseal.com/">Visit website ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>05 / Kedai Djanggo</h3>
-      <p><strong>Team project · Food ordering</strong></p>
-      <p>I worked on this QR ordering system with the team. Customers can browse the menu, add items to their cart, and pay via Midtrans.</p>
-      <p><sub>Laravel · Blade · Midtrans</sub></p>
-      <a href="https://github.com/azra-ahmad/kedai-djanggo">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>06 / Libo</h3>
-      <p><strong>Team project · Desktop application</strong></p>
-      <p>I worked with the team on a library management app for cataloging books and tracking loans.</p>
-      <p><sub>Java Swing · Spring Boot · MySQL</sub></p>
-      <a href="https://github.com/azra-ahmad/libo">Explore repository →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>07 / Katalog Film</h3>
-      <p><strong>Team project · Multimedia coursework</strong></p>
-      <p>I worked with the team on a public movie catalog with film detail pages and an admin interface for managing entries.</p>
-      <p><sub>PHP · CodeIgniter</sub></p>
-      <a href="https://github.com/azra-ahmad/katalog-film">Explore repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>08 / Klinik Kecantikan</h3>
-      <p><strong>Team project · Web application</strong></p>
-      <p>I worked with the team on a clinic website with appointment booking and an admin interface.</p>
-      <p><sub>PHP</sub></p>
-      <a href="https://github.com/Wassabie/klinik_kecantikan">Explore repository →</a>
-    </td>
-  </tr>
-</table>
+**Computer vision · Bachelor's thesis (Skripsi) · 2026**
 
-<details>
-<summary>Supporting projects and earlier coursework</summary>
+An image-classification application that connects an EfficientNet-B0 model to a camera and upload interface.
 
-| Project | What it explores | Stack |
-|---|---|---|
-| [Movase](https://github.com/mrafi-aditya/movase-3d) · [Web demo](https://movase-one.vercel.app) | An interactive glTF scene with camera controls and click-to-move animation | JavaScript · Babylon.js · glTF |
-| [MovieLibrary](https://github.com/mrafi-aditya/movielibrary-watchlist) | Watch-list CRUD through a React interface and PHP JSON API | React · PHP · MySQL |
-| [TCP / UDP Socket Programming](https://github.com/mrafi-aditya/tcp-udp-socket-lab) | Multi-client chat, commands, file transfer, and logging | Python · Sockets · Threading |
-| [Loading Skripsi](https://github.com/mrafi-aditya/loading-skripsi) | A Canvas game with a local score API and leaderboard | JavaScript · Flask · JSON |
-| [3D Lighting & Shadows](https://github.com/mrafi-aditya/Web-Based-Simple-Model-Shadow) | Materials, lighting, camera setup, and ground shadows | Babylon.js · glTF |
-| [Basic 3D Viewer](https://github.com/mrafi-aditya/Web_Based_Simple_Model) | The starting point of the graphics coursework series | Babylon.js · JavaScript |
-| [UDP Client–Server](https://github.com/mrafi-aditya/udp_clientserver) | A small request/reply networking exercise | Python · UDP |
+**My work:** model integration, image preprocessing, and a Streamlit interface showing class probabilities and confidence warnings.
 
-</details>
+<sub>Python · TensorFlow / Keras · Streamlit</sub>
 
-## Currently building
+[Explore repository →](https://github.com/mrafi-aditya/goat-disease-classifier)
 
-An ongoing client project I'm developing with a team.
+### Stress Indication Detection
+
+**NLP · Scientific writing project (Penulisan Ilmiah) · 2025**
+
+A CSV-based application for exploring stress indications in Indonesian-language text using IndoBERT.
+
+**My work:** text preprocessing, classifier inference, and tables, summaries, and CSV export for reviewing results.
+
+<sub>Python · pandas · PyTorch · IndoBERT · Streamlit</sub>
+
+<sub>Private repository</sub>
+
+## Client projects
+
+### Raffseal Dashboard
+
+**Deployed · Team project**
+
+A business dashboard developed with the Raffseal team.
+
+**My work:** dashboard workflows, role-based access, and purchase-order document features.
+
+<sub>PHP · Laravel · Filament · Livewire · Private source code</sub>
+
+[Visit website ↗](https://indoraffseal.com/)
 
 ### Fotomotif
 
@@ -109,6 +55,32 @@ A motorcycle photography marketplace that helps riders discover photos of their 
 **My focus:** visual-search model integration, saved-motor workflows, and checkout/payment flows using Midtrans Sandbox.
 
 <sub>SvelteKit · TypeScript · Python · PostgreSQL</sub>
+
+### Kedai Djanggo
+
+**Team project · University coursework for a client**
+
+I worked directly with the client as part of the team that built this QR ordering system. Customers can browse the menu, add items to their cart, and pay via Midtrans.
+
+<sub>Laravel · Blade · Midtrans</sub>
+
+[Explore repository →](https://github.com/azra-ahmad/kedai-djanggo)
+
+## University projects
+
+| Project | Description | Stack |
+|---|---|---|
+| [K-Stage Hub](https://github.com/mrafi-aditya/k-stage-hub) | A fan community app with TCP uploads, UDP video frames, and shared chat. I worked on service integration, uploads, and the Streamlit interface. | Python · Sockets · SQLite · Streamlit · Docker Compose |
+| [Libo](https://github.com/azra-ahmad/libo) | Team project for cataloging library books and tracking loans. | Java Swing · Spring Boot · MySQL |
+| [Katalog Film](https://github.com/azra-ahmad/katalog-film) | Team project for browsing film details and managing catalog entries. | PHP · CodeIgniter |
+| [Klinik Kecantikan](https://github.com/Wassabie/klinik_kecantikan) | Team project for appointment booking and clinic administration. | PHP |
+| [Movase](https://github.com/mrafi-aditya/movase-3d) · [Web demo](https://movase-one.vercel.app) | An interactive glTF scene with camera controls and click-to-move animation | JavaScript · Babylon.js · glTF |
+| [MovieLibrary](https://github.com/mrafi-aditya/movielibrary-watchlist) | Watch-list CRUD through a React interface and PHP JSON API | React · PHP · MySQL |
+| [TCP / UDP Socket Programming](https://github.com/mrafi-aditya/tcp-udp-socket-lab) | Multi-client chat, commands, file transfer, and logging | Python · Sockets · Threading |
+| [Loading Skripsi](https://github.com/mrafi-aditya/loading-skripsi) | A Canvas game with a local score API and leaderboard | JavaScript · Flask · JSON |
+| [3D Lighting & Shadows](https://github.com/mrafi-aditya/Web-Based-Simple-Model-Shadow) | Materials, lighting, camera setup, and ground shadows | Babylon.js · glTF |
+| [Basic 3D Viewer](https://github.com/mrafi-aditya/Web_Based_Simple_Model) | The starting point of the graphics coursework series | Babylon.js · JavaScript |
+| [UDP Client–Server](https://github.com/mrafi-aditya/udp_clientserver) | A small request/reply networking exercise | Python · UDP |
 
 ## Technical skills
 
