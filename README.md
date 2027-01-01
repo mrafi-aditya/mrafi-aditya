@@ -39,12 +39,12 @@ Individual and team projects across machine learning, networking, and applicatio
       <a href="https://github.com/mrafi-aditya/k-stage-hub">Explore repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>04 / Movase</h3>
-      <p><strong>Interactive graphics · Coursework</strong></p>
-      <p>A browser-based 3D scene for exploring a glTF model and moving it by clicking the ground.</p>
-      <p><strong>My work:</strong> scene setup, camera and lighting controls, and click-to-move interaction using Babylon.js.</p>
-      <p><sub>JavaScript · HTML · Babylon.js · glTF</sub></p>
-      <a href="https://github.com/mrafi-aditya/movase-3d">Explore repository →</a> · <a href="https://movase-one.vercel.app">Web demo ↗</a>
+      <h3>04 / Raffseal Dashboard</h3>
+      <p><strong>Deployed · Team project</strong></p>
+      <p>A business dashboard developed with the Raffseal team.</p>
+      <p><strong>My work:</strong> dashboard workflows, role-based access, and purchase-order document features.</p>
+      <p><sub>PHP · Laravel · Filament · Livewire · Private source code</sub></p>
+      <a href="https://indoraffseal.com/">Visit website ↗</a>
     </td>
   </tr>
   <tr>
@@ -86,6 +86,7 @@ Individual and team projects across machine learning, networking, and applicatio
 
 | Project | What it explores | Stack |
 |---|---|---|
+| [Movase](https://github.com/mrafi-aditya/movase-3d) · [Web demo](https://movase-one.vercel.app) | An interactive glTF scene with camera controls and click-to-move animation | JavaScript · Babylon.js · glTF |
 | [MovieLibrary](https://github.com/mrafi-aditya/movielibrary-watchlist) | Watch-list CRUD through a React interface and PHP JSON API | React · PHP · MySQL |
 | [TCP / UDP Socket Programming](https://github.com/mrafi-aditya/tcp-udp-socket-lab) | Multi-client chat, commands, file transfer, and logging | Python · Sockets · Threading |
 | [Loading Skripsi](https://github.com/mrafi-aditya/loading-skripsi) | A Canvas game with a local score API and leaderboard | JavaScript · Flask · JSON |
@@ -97,26 +98,17 @@ Individual and team projects across machine learning, networking, and applicatio
 
 ## Currently building
 
-I'm working on these client projects as part of their development teams. Both are **in development** and their source code is private.
+An ongoing client project I'm developing with a team.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Fotomotif</h3>
-      <p><strong>In development</strong></p>
-      <p>A motorcycle photography marketplace that helps riders discover photos of their bikes.</p>
-      <p><strong>My focus:</strong> visual-search model integration, saved-motor workflows, and checkout/payment flows using Midtrans Sandbox.</p>
-      <p><sub>SvelteKit · TypeScript · Python · PostgreSQL</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Raffseal Dashboard</h3>
-      <p><strong>In development</strong></p>
-      <p>An internal business dashboard being developed with the Raffseal team.</p>
-      <p><strong>My focus:</strong> dashboard workflows, role-based access, and purchase-order document features.</p>
-      <p><sub>PHP · Laravel · Filament · Livewire</sub></p>
-    </td>
-  </tr>
-</table>
+### Fotomotif
+
+**In development · Private source code**
+
+A motorcycle photography marketplace that helps riders discover photos of their bikes.
+
+**My focus:** visual-search model integration, saved-motor workflows, and checkout/payment flows using Midtrans Sandbox.
+
+<sub>SvelteKit · TypeScript · Python · PostgreSQL</sub>
 
 ## Technical skills
 
